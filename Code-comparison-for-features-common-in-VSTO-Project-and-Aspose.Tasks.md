@@ -8,6 +8,6 @@ This section includes the following topics:
 * [Adding Links for Tasks](http://www.aspose.com/docs/display/tasksnet/1.2.4+Adding+Links+for+Tasks)
 * [Create Resources and Link](http://www.aspose.com/docs/display/tasksnet/1.2.5+Create+Resources+and+Link)
 
-*Download*
+**Download**
 
-* [Sample Code|]
+* [Sample Code]()
